@@ -1,0 +1,14 @@
+# Secrets - never commit the real API key
+.env
+
+# Live API response cache (regenerable, and re-running should be free
+# locally; other machines rebuild their own cache)
+cache/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# NOTE: reports/ is intentionally NOT ignored. Sample/offline reports are
+# useful demo evidence; live reports can be deleted before publishing if
+# they should not ship.
