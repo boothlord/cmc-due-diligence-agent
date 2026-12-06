@@ -1,0 +1,235 @@
+{
+  "status": {
+    "timestamp": "2026-12-05T12:00:00.000Z",
+    "error_code": 0,
+    "error_message": null,
+    "elapsed": 12,
+    "credit_count": 1,
+    "notice": "SAMPLE DATA - canned response for offline mode"
+  },
+  "data": [
+    {
+      "id": 1001,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "slug": "bitcoin",
+      "cmc_rank": 1,
+      "num_market_pairs": 637,
+      "circulating_supply": 19790000,
+      "total_supply": 19790000,
+      "max_supply": 21000000,
+      "infinite_supply": false,
+      "last_updated": "2026-12-05T12:00:00.000Z",
+      "date_added": "2013-04-28T00:00:00.000Z",
+      "tags": [
+        "mineable",
+        "pow"
+      ],
+      "platform": null,
+      "self_reported_circulating_supply": null,
+      "self_reported_market_cap": null,
+      "quote": {
+        "USD": {
+          "price": 97420.0,
+          "volume_24h": 48500000000.0,
+          "volume_change_24h": 12.3,
+          "percent_change_1h": 0.4,
+          "percent_change_24h": 2.1,
+          "percent_change_7d": 5.8,
+          "percent_change_30d": 12.4,
+          "percent_change_60d": 18.9,
+          "percent_change_90d": 24.6,
+          "market_cap": 1927941800000.0,
+          "market_cap_dominance": 52.97,
+          "fully_diluted_market_cap": 2045820000000.0,
+          "last_updated": "2026-12-05T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "id": 1002,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "slug": "ethereum",
+      "cmc_rank": 2,
+      "num_market_pairs": 774,
+      "circulating_supply": 120400000,
+      "total_supply": 120400000,
+      "max_supply": null,
+      "infinite_supply": true,
+      "last_updated": "2026-12-05T12:00:00.000Z",
+      "date_added": "2013-04-28T00:00:00.000Z",
+      "tags": [
+        "pos"
+      ],
+      "platform": null,
+      "self_reported_circulating_supply": null,
+      "self_reported_market_cap": null,
+      "quote": {
+        "USD": {
+          "price": 3412.0,
+          "volume_24h": 26800000000.0,
+          "volume_change_24h": 18.6,
+          "percent_change_1h": 0.6,
+          "percent_change_24h": 3.2,
+          "percent_change_7d": 8.1,
+          "percent_change_30d": 9.7,
+          "percent_change_60d": 14.2,
+          "percent_change_90d": 31.2,
+          "market_cap": 410804800000.0,
+          "market_cap_dominance": 11.29,
+          "fully_diluted_market_cap": 410804800000.0,
+          "last_updated": "2026-12-05T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "id": 1003,
+      "name": "XRP",
+      "symbol": "XRP",
+      "slug": "xrp",
+      "cmc_rank": 3,
+      "num_market_pairs": 911,
+      "circulating_supply": 57500000000.0,
+      "total_supply": 99980000000.0,
+      "max_supply": 100000000000.0,
+      "infinite_supply": false,
+      "last_updated": "2026-12-05T12:00:00.000Z",
+      "date_added": "2013-04-28T00:00:00.000Z",
+      "tags": [
+        "pos"
+      ],
+      "platform": null,
+      "self_reported_circulating_supply": null,
+      "self_reported_market_cap": null,
+      "quote": {
+        "USD": {
+          "price": 2.31,
+          "volume_24h": 4200000000.0,
+          "volume_change_24h": 4.1,
+          "percent_change_1h": 0.1,
+          "percent_change_24h": 0.9,
+          "percent_change_7d": -2.3,
+          "percent_change_30d": 4.1,
+          "percent_change_60d": 6.8,
+          "percent_change_90d": 9.3,
+          "market_cap": 132825000000.0,
+          "market_cap_dominance": 3.65,
+          "fully_diluted_market_cap": 231000000000.0,
+          "last_updated": "2026-12-05T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "id": 1004,
+      "name": "Solana",
+      "symbol": "SOL",
+      "slug": "solana",
+      "cmc_rank": 4,
+      "num_market_pairs": 1048,
+      "circulating_supply": 486200000.0,
+      "total_supply": 590800000.0,
+      "max_supply": null,
+      "infinite_supply": true,
+      "last_updated": "2026-12-05T12:00:00.000Z",
+      "date_added": "2013-04-28T00:00:00.000Z",
+      "tags": [
+        "pos"
+      ],
+      "platform": null,
+      "self_reported_circulating_supply": null,
+      "self_reported_market_cap": null,
+      "quote": {
+        "USD": {
+          "price": 214.5,
+          "volume_24h": 5900000000.0,
+          "volume_change_24h": -8.4,
+          "percent_change_1h": -0.3,
+          "percent_change_24h": -1.8,
+          "percent_change_7d": 3.4,
+          "percent_change_30d": -6.2,
+          "percent_change_60d": 4.9,
+          "percent_change_90d": 15.8,
+          "market_cap": 104289900000.0,
+          "market_cap_dominance": 2.87,
+          "fully_diluted_market_cap": 126726600000.0,
+          "last_updated": "2026-12-05T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "id": 1005,
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "slug": "dogecoin",
+      "cmc_rank": 5,
+      "num_market_pairs": 1185,
+      "circulating_supply": 147500000000.0,
+      "total_supply": 147500000000.0,
+      "max_supply": null,
+      "infinite_supply": true,
+      "last_updated": "2026-12-05T12:00:00.000Z",
+      "date_added": "2013-04-28T00:00:00.000Z",
+      "tags": [
+        "pos"
+      ],
+      "platform": null,
+      "self_reported_circulating_supply": null,
+      "self_reported_market_cap": null,
+      "quote": {
+        "USD": {
+          "price": 0.318,
+          "volume_24h": 3100000000.0,
+          "volume_change_24h": 35.2,
+          "percent_change_1h": 0.9,
+          "percent_change_24h": 4.6,
+          "percent_change_7d": -5.9,
+          "percent_change_30d": 18.2,
+          "percent_change_60d": 9.4,
+          "percent_change_90d": 42.7,
+          "market_cap": 46905000000.0,
+          "market_cap_dominance": 1.29,
+          "fully_diluted_market_cap": 46905000000.0,
+          "last_updated": "2026-12-05T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "id": 1006,
+      "name": "Cardano",
+      "symbol": "ADA",
+      "slug": "cardano",
+      "cmc_rank": 6,
+      "num_market_pairs": 1322,
+      "circulating_supply": 35900000000.0,
+      "total_supply": 37900000000.0,
+      "max_supply": 45000000000.0,
+      "infinite_supply": false,
+      "last_updated": "2026-12-05T12:00:00.000Z",
+      "date_added": "2013-04-28T00:00:00.000Z",
+      "tags": [
+        "pos"
+      ],
+      "platform": null,
+      "self_reported_circulating_supply": null,
+      "self_reported_market_cap": null,
+      "quote": {
+        "USD": {
+          "price": 0.94,
+          "volume_24h": 620000000.0,
+          "volume_change_24h": -22.5,
+          "percent_change_1h": -0.2,
+          "percent_change_24h": -0.6,
+          "percent_change_7d": 1.2,
+          "percent_change_30d": -3.8,
+          "percent_change_60d": 2.1,
+          "percent_change_90d": 6.4,
+          "market_cap": 33745999999.999996,
+          "market_cap_dominance": 0.93,
+          "fully_diluted_market_cap": 42300000000.0,
+          "last_updated": "2026-12-05T12:00:00.000Z"
+        }
+      }
+    }
+  ]
+}
