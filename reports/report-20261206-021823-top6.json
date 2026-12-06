@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-12-06T02:18:23+00:00",
+  "mode": "offline (sample data)",
+  "market_regime": "Market regime: risk-on - total market cap $3.64T, expanding +1.84% vs yesterday, BTC dominance 54.6%, ETH dominance 11.3%.",
+  "weights": {
+    "momentum": 0.3,
+    "liquidity": 0.25,
+    "dilution": 0.2,
+    "volatility": 0.25
+  },
+  "results": [
+    {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "cmc_rank": 2,
+      "price_usd": 3412.0,
+      "market_cap_usd": 410804800000.0,
+      "volume_24h_usd": 26800000000.0,
+      "scores": {
+        "momentum": 74.8,
+        "liquidity": 67.2,
+        "dilution_safety": 100.0,
+        "volatility": 75.7,
+        "composite": 78.2
+      },
+      "volatility_regime": "Normal",
+      "ohlcv_used": true,
+      "verdict": "Strong",
+      "explanations": {
+        "momentum": "Weighted trend +13.6% across windows (24h +3.2%, 7d +8.1%, 30d +9.7%, 90d +31.2%).",
+        "liquidity": "Turnover 6.52% of market cap ($26.80B volume vs $410.80B cap); volume steady (+18.6% in 24h).",
+        "dilution_safety": "Market cap is 100% of FDV; 0% of supply still to circulate.",
+        "volatility": "Daily-return stdev 2.86% over 89 days of OHLCV history."
+      }
+    },
+    {
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "cmc_rank": 1,
+      "price_usd": 97420.0,
+      "market_cap_usd": 1927941800000.0,
+      "volume_24h_usd": 48500000000.0,
+      "scores": {
+        "momentum": 72.2,
+        "liquidity": 51.9,
+        "dilution_safety": 94.2,
+        "volatility": 82.1,
+        "composite": 74.0
+      },
+      "volatility_regime": "Normal",
+      "ohlcv_used": true,
+      "verdict": "Constructive",
+      "explanations": {
+        "momentum": "Weighted trend +11.9% across windows (24h +2.1%, 7d +5.8%, 30d +12.4%, 90d +24.6%).",
+        "liquidity": "Turnover 2.52% of market cap ($48.50B volume vs $1927.94B cap); volume steady (+12.3% in 24h).",
+        "dilution_safety": "Market cap is 94% of FDV; 6% of supply still to circulate.",
+        "volatility": "Daily-return stdev 2.33% over 89 days of OHLCV history."
+      }
+    },
+    {
+      "symbol": "SOL",
+      "name": "Solana",
+      "cmc_rank": 4,
+      "price_usd": 214.5,
+      "market_cap_usd": 104289900000.0,
+      "volume_24h_usd": 5900000000.0,
+      "scores": {
+        "momentum": 55.7,
+        "liquidity": 64.9,
+        "dilution_safety": 82.3,
+        "volatility": 70.4,
+        "composite": 67.0
+      },
+      "volatility_regime": "Normal",
+      "ohlcv_used": true,
+      "verdict": "Constructive",
+      "explanations": {
+        "momentum": "Weighted trend +2.8% across windows (24h -1.8%, 7d +3.4%, 30d -6.2%, 90d +15.8%).",
+        "liquidity": "Turnover 5.66% of market cap ($5.90B volume vs $104.29B cap); volume steady (-8.4% in 24h).",
+        "dilution_safety": "Market cap is 82% of FDV; 18% of supply still to circulate.",
+        "volatility": "Daily-return stdev 3.30% over 89 days of OHLCV history."
+      }
+    },
+    {
+      "symbol": "DOGE",
+      "name": "Dogecoin",
+      "cmc_rank": 5,
+      "price_usd": 0.318,
+      "market_cap_usd": 46905000000.0,
+      "volume_24h_usd": 3100000000.0,
+      "scores": {
+        "momentum": 76.9,
+        "liquidity": 67.4,
+        "dilution_safety": 100.0,
+        "volatility": 0.0,
+        "composite": 59.9
+      },
+      "volatility_regime": "Turbulent",
+      "ohlcv_used": false,
+      "verdict": "Watch",
+      "explanations": {
+        "momentum": "Weighted trend +15.1% across windows (24h +4.6%, 7d -5.9%, 30d +18.2%, 90d +42.7%).",
+        "liquidity": "Turnover 6.61% of market cap ($3.10B volume vs $46.91B cap); volume surging (+35.2% in 24h).",
+        "dilution_safety": "Market cap is 100% of FDV; 0% of supply still to circulate.",
+        "volatility": "OHLCV unavailable; fallback sigma 21.00% from the dispersion of the 24h/7d/30d/90d windows."
+      }
+    },
+    {
+      "symbol": "ADA",
+      "name": "Cardano",
+      "cmc_rank": 6,
+      "price_usd": 0.94,
+      "market_cap_usd": 33745999999.999996,
+      "volume_24h_usd": 620000000.0,
+      "scores": {
+        "momentum": 51.5,
+        "liquidity": 46.8,
+        "dilution_safety": 79.8,
+        "volatility": 58.8,
+        "composite": 57.8
+      },
+      "volatility_regime": "Normal",
+      "ohlcv_used": false,
+      "verdict": "Watch",
+      "explanations": {
+        "momentum": "Weighted trend +0.7% across windows (24h -0.6%, 7d +1.2%, 30d -3.8%, 90d +6.4%).",
+        "liquidity": "Turnover 1.84% of market cap ($620.0M volume vs $33.75B cap); volume steady (-22.5% in 24h).",
+        "dilution_safety": "Market cap is 80% of FDV; 20% of supply still to circulate.",
+        "volatility": "OHLCV unavailable; fallback sigma 4.27% from the dispersion of the 24h/7d/30d/90d windows."
+      }
+    },
+    {
+      "symbol": "XRP",
+      "name": "XRP",
+      "cmc_rank": 3,
+      "price_usd": 2.31,
+      "market_cap_usd": 132825000000.0,
+      "volume_24h_usd": 4200000000.0,
+      "scores": {
+        "momentum": 56.0,
+        "liquidity": 55.6,
+        "dilution_safety": 57.5,
+        "volatility": 50.6,
+        "composite": 54.9
+      },
+      "volatility_regime": "Turbulent",
+      "ohlcv_used": false,
+      "verdict": "Watch",
+      "explanations": {
+        "momentum": "Weighted trend +3.0% across windows (24h +0.9%, 7d -2.3%, 30d +4.1%, 90d +9.3%).",
+        "liquidity": "Turnover 3.16% of market cap ($4.20B volume vs $132.82B cap); volume steady (+4.1% in 24h).",
+        "dilution_safety": "Market cap is 57% of FDV; 43% of supply still to circulate.",
+        "volatility": "OHLCV unavailable; fallback sigma 4.95% from the dispersion of the 24h/7d/30d/90d windows."
+      }
+    }
+  ]
+}

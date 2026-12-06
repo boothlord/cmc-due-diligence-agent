@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-12-06T02:23:56+00:00",
+  "mode": "live (CMC Pro API)",
+  "market_regime": "Market regime: risk-off - total market cap $1.62T, contracting -0.89% vs yesterday, BTC dominance 54.0%, ETH dominance 10.2%.",
+  "weights": {
+    "momentum": 0.3,
+    "liquidity": 0.25,
+    "dilution": 0.2,
+    "volatility": 0.25
+  },
+  "results": [
+    {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "cmc_rank": 3,
+      "price_usd": 1359.4644015216265,
+      "market_cap_usd": 166234286019.12155,
+      "volume_24h_usd": 31489981983.958874,
+      "scores": {
+        "momentum": 9.1,
+        "liquidity": 84.4,
+        "dilution_safety": 100.0,
+        "volatility": 0.0,
+        "composite": 43.8
+      },
+      "volatility_regime": "Turbulent",
+      "ohlcv_used": false,
+      "verdict": "Weak",
+      "explanations": {
+        "momentum": "Weighted trend -28.8% across windows (24h -2.3%, 7d -17.3%, 30d -39.3%, 90d -45.7%).",
+        "liquidity": "Turnover 18.94% of market cap ($31.49B volume vs $166.23B cap); volume steady (-8.1% in 24h).",
+        "dilution_safety": "Market cap is 100% of FDV; 0% of supply still to circulate.",
+        "volatility": "OHLCV unavailable; fallback sigma 20.04% from the dispersion of the 24h/7d/30d/90d windows."
+      }
+    },
+    {
+      "symbol": "SOL",
+      "name": "Solana",
+      "cmc_rank": 7,
+      "price_usd": 58.869694970975274,
+      "market_cap_usd": 34913087283.33242,
+      "volume_24h_usd": 7040788736.126117,
+      "scores": {
+        "momentum": 11.4,
+        "liquidity": 85.4,
+        "dilution_safety": 92.8,
+        "volatility": 0.0,
+        "composite": 43.3
+      },
+      "volatility_regime": "Turbulent",
+      "ohlcv_used": false,
+      "verdict": "Weak",
+      "explanations": {
+        "momentum": "Weighted trend -25.6% across windows (24h +5.0%, 7d -16.4%, 30d -34.6%, 90d -44.2%).",
+        "liquidity": "Turnover 20.17% of market cap ($7.04B volume vs $34.91B cap); volume fading (-30.9% in 24h).",
+        "dilution_safety": "Market cap is 93% of FDV; 7% of supply still to circulate.",
+        "volatility": "OHLCV unavailable; fallback sigma 21.69% from the dispersion of the 24h/7d/30d/90d windows."
+      }
+    },
+    {
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "cmc_rank": 1,
+      "price_usd": 43590.7428300042,
+      "market_cap_usd": 877042476433.9723,
+      "volume_24h_usd": 73081555400.78981,
+      "scores": {
+        "momentum": 7.0,
+        "liquidity": 71.2,
+        "dilution_safety": 95.8,
+        "volatility": 0.0,
+        "composite": 39.1
+      },
+      "volatility_regime": "Turbulent",
+      "ohlcv_used": false,
+      "verdict": "Weak",
+      "explanations": {
+        "momentum": "Weighted trend -32.3% across windows (24h -1.4%, 7d -26.5%, 30d -42.7%, 90d -45.5%).",
+        "liquidity": "Turnover 8.33% of market cap ($73.08B volume vs $877.04B cap); volume steady (-29.1% in 24h).",
+        "dilution_safety": "Market cap is 96% of FDV; 4% of supply still to circulate.",
+        "volatility": "OHLCV unavailable; fallback sigma 20.22% from the dispersion of the 24h/7d/30d/90d windows."
+      }
+    }
+  ]
+}
